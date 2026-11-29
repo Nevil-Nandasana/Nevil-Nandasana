@@ -1,33 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 156" width="840" height="156" role="img" aria-labelledby="title desc">
-  <title id="title">CodeReviewer static-analysis benchmark</title>
-  <desc id="desc">On 200 test cases, the rules achieved 88.2 percent precision, 75.0 percent recall and 81.1 percent F1. The bars share a scale from zero to one hundred percent.</desc>
-  <defs>
-    <pattern id="track" width="7" height="7" patternUnits="userSpaceOnUse">
-      <rect width="7" height="7" fill="#39354a"/>
-      <path d="m-2 2 4-4m-2 9 7-7m-2 9 4-4" stroke="#595267" stroke-width="1"/>
-    </pattern>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 172" width="840" height="172" role="img" aria-labelledby="title desc">
+  <title id="title">Grahvani solar-return benchmark</title>
+  <desc id="desc">Median calculation time fell from 206.3 milliseconds to 42.3 milliseconds, a 79.5 percent reduction. The bars share the same scale.</desc>
   <style>
     @media (prefers-reduced-motion: no-preference) {
-      .bar {transform-box:fill-box;transform-origin:left;animation:draw 1.8s cubic-bezier(.22,.75,.22,1) backwards}
-      .recall {animation-delay:.16s} .f1 {animation-delay:.32s}
+      .bar {transform-box:fill-box;transform-origin:left;animation:draw 1.4s cubic-bezier(.22,.75,.22,1) backwards}
+      .after {animation-delay:.2s}
       @keyframes draw {from {transform:scaleX(0)} to {transform:scaleX(1)}}
     }
   </style>
-  <rect width="840" height="156" rx="12" fill="#201e2d"/>
-  <path d="M282 25v106m276-106v106" stroke="#484255"/>
+  <rect width="840" height="172" rx="12" fill="#201e2d"/>
+  <path d="M616 25v122" stroke="#484255"/>
   <g font-family="Inter,Segoe UI,Arial,sans-serif">
-    <g font-size="22" fill="#d9d2e1">
-      <text x="26" y="41">Precision</text><text x="302" y="41">Recall</text><text x="578" y="41">F1 score</text>
+    <text x="24" y="37" font-size="20" font-weight="600" fill="#fff7f1">Median solar-return calculation</text>
+    <g font-size="17" fill="#d9d2e1">
+      <text x="24" y="86">Before</text>
+      <text x="24" y="134">After</text>
+      <text x="590" y="86" text-anchor="end">206.3 ms</text>
+      <text x="590" y="134" text-anchor="end">42.3 ms</text>
+      <text x="641" y="118">lower latency</text>
     </g>
-    <g font-size="48" font-weight="650" letter-spacing="-1.5" fill="#fff7f1">
-      <text x="24" y="98">88.2%</text><text x="300" y="98">75.0%</text><text x="576" y="98" fill="#ffc6a5">81.1%</text>
-    </g>
+    <text x="638" y="91" font-size="49" font-weight="700" letter-spacing="-1.5" fill="#ffc6a5">79.5%</text>
   </g>
-  <g fill="url(#track)">
-    <rect x="26" y="119" width="232" height="7" rx="3.5"/><rect x="302" y="119" width="232" height="7" rx="3.5"/><rect x="578" y="119" width="232" height="7" rx="3.5"/>
+  <g fill="#39354a">
+    <rect x="102" y="74" width="387" height="14" rx="7"/>
+    <rect x="102" y="122" width="387" height="14" rx="7"/>
   </g>
-  <rect class="bar" x="26" y="119" width="204.624" height="7" rx="3.5" fill="#c6a6ec"/>
-  <rect class="bar recall" x="302" y="119" width="174" height="7" rx="3.5" fill="#c6a6ec"/>
-  <rect class="bar f1" x="578" y="119" width="188.152" height="7" rx="3.5" fill="#ffbc95"/>
+  <rect class="bar" x="102" y="74" width="387" height="14" rx="7" fill="#c6a6ec"/>
+  <rect class="bar after" x="102" y="122" width="79.35" height="14" rx="7" fill="#ffbc95"/>
 </svg>

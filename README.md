@@ -1,20 +1,20 @@
 # ![Nevil Nandasana — AI systems, backend engineering and Android](./assets/nevil.svg)
 
-I build tools that review code, transcribe speech, and coordinate AI workflows. When I build a code reviewer, I count how often it flags safe code. When I build a speech service, I measure the wait between the last word and the transcript.
+I build AI systems, backend services, and mobile apps. My projects range from streaming speech recognition to distributed event processing. I use benchmarks to check where an implementation spends its time and whether an optimization changes the result.
 
-[Selected projects](#selected-projects) &nbsp;·&nbsp; [CodeReviewer benchmark](https://github.com/Nevil-Nandasana/CodeReviewer/blob/main/evaluation/results/report.md) &nbsp;·&nbsp; [All repositories](https://github.com/Nevil-Nandasana?tab=repositories)
+[Selected projects](#selected-projects) &nbsp;·&nbsp; [More projects](#more-projects) &nbsp;·&nbsp; [Public repositories](https://github.com/Nevil-Nandasana?tab=repositories)
 
 ## Selected projects
 
-### [CodeReviewer](https://github.com/Nevil-Nandasana/CodeReviewer) · AI-assisted pull request review
+### Grahvani · Cross-platform astrology app
 
-I built a GitHub app that traces how data moves through Python code and pairs that analysis with a language-model review. A background worker posts findings on the lines a developer changed.
+Grahvani calculates birth charts with an ephemeris engine and streams interpretations that draw on passages retrieved from a reference library. The Flutter app caches charts locally so users can revisit them offline.
 
-The static-analysis engine reached **81.1% F1** on the **200-case test split** of a 240-case benchmark. It flagged **0 of 120 clean cases**, including 40 examples designed to look suspicious.
+In an internal benchmark, median solar-return calculation time fell from **206.3 ms to 42.3 ms** after moving full chart generation out of the search loop. The resulting chart fields matched across all nine comparisons.
 
-[![Static-analysis results on the test split. Precision 88.2%, recall 75.0%, F1 81.1%.](./assets/benchmark.svg)](https://github.com/Nevil-Nandasana/CodeReviewer/blob/main/evaluation/results/report.md)
+![Grahvani internal benchmark. Median solar-return calculation fell from 206.3 ms to 42.3 ms, a 79.5% reduction.](./assets/benchmark.svg)
 
-`Python` `FastAPI` `Celery` `Redis` `PostgreSQL` `React`
+`Flutter` `Python` `FastAPI` `PostgreSQL` `pgvector` `Redis` · Private repository
 
 ### [StreamBench](https://github.com/Nevil-Nandasana/StreamBench) · Real-time speech transcription
 
@@ -33,3 +33,12 @@ A task can start as soon as its dependencies finish. The engine can switch model
 A Kotlin camera app for revisiting photos by place. Capture a shot, browse the gallery, or find it on the map. Room keeps the photo records on the device.
 
 `Kotlin` `Android` `Room`
+
+## More projects
+
+Source code for these projects is in private repositories.
+
+- **LearWise** · A language-learning platform with a configurable curriculum, local Whisper transcription, and grading that can handle multiple-choice questions without an external model. `FastAPI` `PostgreSQL` `React`
+- **Cloud FinOps Intelligence Platform** · Normalizes AWS and Google Cloud billing data so teams can compare spending, detect anomalies, and forecast costs from one dashboard. `Python` `AWS` `Google Cloud` `React`
+- **Distributed Message Broker** · A Kafka-inspired Java broker with partitioned append-only logs, leader election, follower replication, and consumer groups. `Java` `Spring Boot` `PostgreSQL`
+- **FocusLock** · A desktop focus tool that checks whether current activity aligns with the task the user set. It combines rules and a classifier, and tracks each focus session with a state machine. `Python` `Flask` `Flutter` `SQLite`
