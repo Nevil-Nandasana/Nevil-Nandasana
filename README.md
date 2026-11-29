@@ -1,39 +1,35 @@
-<h1 align="center">Nevil Nandasana</h1>
+# ![Nevil Nandasana — AI systems, backend engineering and Android](./assets/nevil.svg)
 
-<p align="center"><strong>AI Systems · Backend Engineering · Android</strong></p>
+I build tools that review code, transcribe speech, and coordinate AI workflows. When I build a code reviewer, I count how often it flags safe code. When I build a speech service, I measure the wait between the last word and the transcript.
 
-<p align="center">
-  <a href="https://nevilnandasana-p1.vercel.app"><strong>Explore my portfolio ↗</strong></a>
-  ·
-  <a href="#selected-projects">Browse selected projects ↓</a>
-</p>
-
-I build AI tools, backend services, and Android apps. My projects use benchmarks to answer practical questions about accuracy, false positives, and latency.
+[Selected projects](#selected-projects) &nbsp;·&nbsp; [CodeReviewer benchmark](https://github.com/Nevil-Nandasana/CodeReviewer/blob/main/evaluation/results/report.md) &nbsp;·&nbsp; [All repositories](https://github.com/Nevil-Nandasana?tab=repositories)
 
 ## Selected projects
 
 ### [CodeReviewer](https://github.com/Nevil-Nandasana/CodeReviewer) · AI-assisted pull request review
 
-Combines Python AST data-flow analysis with language-model review. A background worker processes GitHub pull requests and posts findings inline on changed lines.
+I built a GitHub app that traces how data moves through Python code and pairs that analysis with a language-model review. A background worker posts findings on the lines a developer changed.
 
-> **Benchmark result** · The static-analysis engine reached **81.1% F1** on the 200-case test split and flagged **0 of 120 clean control cases**. The full benchmark includes 240 cases.
+The static-analysis engine reached **81.1% F1** on the **200-case test split** of a 240-case benchmark. It flagged **0 of 120 clean cases**, including 40 examples designed to look suspicious.
+
+[![Static-analysis results on the test split. Precision 88.2%, recall 75.0%, F1 81.1%.](./assets/benchmark.svg)](https://github.com/Nevil-Nandasana/CodeReviewer/blob/main/evaluation/results/report.md)
 
 `Python` `FastAPI` `Celery` `Redis` `PostgreSQL` `React`
 
-### [StreamBench](https://github.com/Nevil-Nandasana/StreamBench) · Real-time speech infrastructure
+### [StreamBench](https://github.com/Nevil-Nandasana/StreamBench) · Real-time speech transcription
 
-Streams audio over WebSockets, detects speech, and runs transcription through a bounded inference queue. The evaluation harness reports word error rate, real-time factor, and p50/p95 latency.
+Audio arrives over a WebSocket while a separate worker transcribes it. A bounded queue limits how much work can back up. My evaluation harness measures word error rate, processing time relative to audio length, and median and p95 latency.
 
 `Python` `FastAPI` `WebSockets` `Docker`
 
-### [Live Lens](https://github.com/Nevil-Nandasana/Live-Lens) · Native Android photo app
-
-A Kotlin app with camera capture, a photo gallery, and a map view, backed by local Room storage.
-
-`Kotlin` `Android` `Room`
-
 ### [Digital Twin AI Orchestration System](https://github.com/Nevil-Nandasana/DigitalTwinAIOrchestrationSystem) · AI workflow orchestration
 
-Runs dependency-aware tasks with model-provider fallback, budget controls, and a Next.js dashboard that shows workflow state.
+A task can start as soon as its dependencies finish. The engine can switch model providers when one times out, enforce a run budget, and show each task's state in a Next.js dashboard.
 
 `Python` `FastAPI` `Next.js` `Docker`
+
+### [Live Lens](https://github.com/Nevil-Nandasana/Live-Lens) · Native Android photography
+
+A Kotlin camera app for revisiting photos by place. Capture a shot, browse the gallery, or find it on the map. Room keeps the photo records on the device.
+
+`Kotlin` `Android` `Room`
