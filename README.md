@@ -2,7 +2,7 @@
 
 I build AI systems, backend services, and mobile apps. My projects range from streaming speech recognition to distributed event processing. I use benchmarks to check where an implementation spends its time and whether an optimization changes the result.
 
-[Selected projects](#selected-projects) &nbsp;·&nbsp; [More projects](#more-projects) &nbsp;·&nbsp; [Public repositories](https://github.com/Nevil-Nandasana?tab=repositories)
+[**Explore my portfolio ↗**](https://nevilnandasana.pages.dev/) &nbsp;·&nbsp; [Selected projects](#selected-projects) &nbsp;·&nbsp; [More projects](#more-projects) &nbsp;·&nbsp; [Public repositories](https://github.com/Nevil-Nandasana?tab=repositories)
 
 ## Selected projects
 
